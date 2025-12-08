@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalmMind Haven - Your Space for Mental Wellness</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-wrapper">
+            <div class="logo">
+                <i class="fas fa-spa"></i>
+                CalmMind Haven
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#offerings">Offerings</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#support">Support</a></li>
+            </ul>
+            <div class="menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-sparkles"></i> Welcome to Your Wellness Journey
+            </div>
+            <h1>Find Peace in Every Moment</h1>
+            <p>Transform your mental wellness through mindfulness, self-care, and compassionate support. Your path to inner calm starts here.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary" id="hero-chat-btn">
+                    Start Your Journey <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#about" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-header">
+            <span class="section-badge">Who We Are</span>
+            <h2>Your Sanctuary for Mental Wellness</h2>
+            <p class="section-subtitle">
+                At CalmMind Haven, we believe everyone deserves access to tools and support for emotional well-being.
+                We combine evidence-based practices with compassionate guidance to help you navigate life's challenges
+                with grace and resilience.
+            </p>
+        </div>
+    </section>
+
+    <!-- Offerings Section -->
+    <section id="offerings">
+        <div class="section-header">
+            <span class="section-badge">What We Offer</span>
+            <h2>Comprehensive Wellness Tools</h2>
+            <p class="section-subtitle">
+                Explore our curated collection of practices designed to support your mental health journey
+            </p>
+        </div>
+
+        <div class="bento-grid">
+            <div class="bento-item bento-large">
+                <i class="fas fa-om"></i>
+                <h3>Guided Meditation</h3>
+                <p>
+                    Immerse yourself in carefully crafted meditation sessions designed to calm your mind, reduce anxiety,
+                    and cultivate deep inner peace. From beginner-friendly practices to advanced techniques, find the perfect
+                    meditation for your moment.
+                </p>
+            </div>
+
+            <div class="bento-item bento-large">
+                <i class="fas fa-wind"></i>
+                <h3>Breathing Exercises</h3>
+                <p>
+                    Master powerful breathing techniques that instantly calm your nervous system. Learn box breathing, 4-7-8 breathing,
+                    and other evidence-based methods to manage stress and anxiety wherever you are.
+                </p>
+            </div>
+
+            <div class="bento-item bento-medium">
+                <i class="fas fa-book-open"></i>
+                <h3>Mindful Journaling</h3>
+                <p>
+                    Process emotions and gain clarity through structured journaling prompts that encourage
+                    self-reflection and emotional awareness.
+                </p>
+            </div>
+
+            <div class="bento-item bento-medium">
+                <i class="fas fa-heart"></i>
+                <h3>Self-Care Rituals</h3>
+                <p>
+                    Build sustainable self-care routines that nurture your body, mind, and spirit for lasting wellness and balance.
+                </p>
+            </div>
+
+            <div class="bento-item bento-medium">
+                <i class="fas fa-brain"></i>
+                <h3>Mindfulness Training</h3>
+                <p>
+                    Develop present-moment awareness to reduce rumination and approach life with greater ease and acceptance.
+                </p>
+            </div>
+
+            <div class="bento-item bento-small">
+                <i class="fas fa-moon"></i>
+                <h3>Sleep Support</h3>
+                <p>Improve your rest with relaxation techniques designed for better sleep quality.</p>
+            </div>
+
+            <div class="bento-item bento-small">
+                <i class="fas fa-users"></i>
+                <h3>Community</h3>
+                <p>Connect with others on similar wellness journeys in a supportive environment.</p>
+            </div>
+
+            <div class="bento-item bento-small">
+                <i class="fas fa-comments"></i>
+                <h3>24/7 Chat</h3>
+                <p>Access compassionate support anytime through our AI wellness assistant.</p>
+            </div>
+
+            <div class="bento-item bento-small">
+                <i class="fas fa-chart-line"></i>
+                <h3>Track Progress</h3>
+                <p>Monitor your wellness journey with insightful tracking tools.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Tip -->
+    <section>
+        <div class="tip-showcase">
+            <div class="tip-content">
+                <h3><i class="fas fa-lightbulb"></i> Today's Wellness Insight</h3>
+                <p class="tip-text" id="daily-tip-text"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <div class="section-header">
+            <span class="section-badge">Success Stories</span>
+            <h2>Real Transformations</h2>
+            <p class="section-subtitle">Hear from our community members who found their path to peace</p>
+        </div>
+
+        <div class="testimonials-container">
+            <div class="testimonial-card">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <p class="testimonial-text">
+                    CalmMind Haven transformed how I approach stress. The breathing exercises became my go-to tool during anxious
+                    moments, and I finally feel like I have control over my emotional responses.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">S</div>
+                    <div class="author-info">
+                        <h4>Sarah Mitchell</h4>
+                        <p>Marketing Professional</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <p class="testimonial-text">
+                    As someone new to meditation, I was skeptical. But the guided sessions here made it so accessible.
+                    Three months in, and I'm sleeping better, feeling calmer, and more present in my daily life.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">J</div>
+                    <div class="author-info">
+                        <h4>James Thompson</h4>
+                        <p>Software Engineer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <p class="testimonial-text">
+                    The 24/7 chat support has been a lifeline. Knowing I can reach out anytime brings incredible peace of mind.
+                    The journaling prompts helped me process emotions I didn't know I was holding onto.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">P</div>
+                    <div class="author-info">
+                        <h4>Priya Kapoor</h4>
+                        <p>Teacher</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Support Section - Botpress Integration Preserved -->
+    <section id="support">
+        <div class="chat-showcase">
+            <div class="chat-content">
+                <span class="section-badge">Get Support</span>
+                <h2>Talk to Our Wellness Assistant</h2>
+                <p>
+                    Need guidance, support, or just someone to listen? Our compassionate AI wellness assistant is available 24/7
+                    to help you navigate your mental health journey with understanding and care.
+                </p>
+                <a href="#" class="chat-button" id="open-chat-btn">
+                    <i class="fas fa-comment-dots"></i>
+                    Open Wellness Chat
+                </a>
+                
+                <!-- Hidden Chat Page -->
+                <div id="chat-page" style="display: none;">
+                    <div class="chat-page-overlay"></div>
+                    <div class="chat-page-container">
+                        <div class="chat-header">
+                            <h3><i class="fas fa-spa"></i> CalmMind Wellness Assistant</h3>
+                            <button id="close-chat" class="close-btn">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="chat-iframe-wrapper">
+                            <iframe 
+                                src="https://cdn.botpress.cloud/webchat/v3.3/shareable.html?configUrl=https://files.bpcontent.cloud/2025/11/05/06/20251105063613-LDEVSYVA.json"
+                                style="width: 100%; height: 100%; border: none;">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>CalmMind Haven</h3>
+                <p>Your digital sanctuary for mindfulness, self-care, and emotional well-being.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Explore</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#offerings">Offerings</a>
+                <a href="#testimonials">Stories</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Support</h4>
+                <a href="#support">Wellness Chat</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="#">Blog</a>
+                <a href="#">Mindfulness Guides</a>
+                <a href="#">Community</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © <span id="year"></span> CalmMind Haven. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
